@@ -1,0 +1,64 @@
+<!doctype html>
+<!--
+  GitHub Pages serves this for any address that doesn't exist.
+  Old Google Sites addresses (any capitalisation, with or without a trailing slash)
+  are forwarded to their new pages; everything else shows "page not found".
+  Paths are absolute because this page is served at whatever address was requested.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Emolab</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var OLD = {
+        'home': '/', 'index': '/',
+        'people': '/people.html',
+        'publications': '/publications.html',
+        'project-sites': '/projects.html', 'projects': '/projects.html',
+        'coping-youtube-series': '/media.html#videos',
+        'media': '/media.html'
+      };
+      var key = decodeURIComponent(location.pathname).toLowerCase()
+        .replace(/^\/+|\/+$/g, '').replace(/\.html$/, '');
+      if (OLD[key]) location.replace(OLD[key]);
+    })();
+  </script>
+  <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Open+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Emolab home">
+        <img class="brand-mark" src="/assets/img/logo.svg" alt="" width="42" height="42">
+        <span class="brand-text">
+          <span class="brand-name">Emolab</span>
+          <span class="brand-sub">Wake Forest University</span>
+        </span>
+      </a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">404</p>
+        <h1>Page not found</h1>
+        <p>This page may have moved when the lab website was redesigned. Try one of these:</p>
+        <p class="hero-actions" style="margin-top:24px">
+          <a class="btn btn--primary" href="/">Home</a>
+          <a class="btn btn--ghost" href="/people.html">People</a>
+          <a class="btn btn--ghost" href="/publications.html">Publications</a>
+          <a class="btn btn--ghost" href="/projects.html">Projects</a>
+          <a class="btn btn--ghost" href="/media.html">Media</a>
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

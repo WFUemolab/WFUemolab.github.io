@@ -1,7 +1,7 @@
 # WFUemolab.github.io
 
 Website of the **Emotional Adaptation and Psychophysiology Lab (Emolab)** at Wake Forest University, directed by Dr. Christian Waugh.
-Live at **https://wfuemolab.github.io/**.
+Live at **https://emolab.psych.wfu.edu/** (custom domain via the `CNAME` file; https://wfuemolab.github.io/ redirects there).
 
 It is a plain static site (HTML + CSS + vanilla JavaScript) hosted on GitHub Pages. There is nothing to install or build: edit a file, commit, push, and the site updates within a minute or two.
 
